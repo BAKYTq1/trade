@@ -1,0 +1,121 @@
+.home-container {
+  min-height: 100vh;
+  background-color: #0d0d0d; /* Сүрөттөгүдөй кочкул кара фон */
+  padding: 40px 60px; /* Капталдарынан кенен боштук */
+  color: white;
+  font-family: 'Inter', Arial, sans-serif;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px; /* Контент өтө жайылып кетпеши үчүн */
+  margin-bottom: 60px;
+}
+
+.welcome-text {
+  font-size: 24px; /* Текстти бир аз чоңойтуу */
+  font-weight: 500;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.menu-btn {
+  background: #1a1a1a; /* Баскычтын фону */
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: 0.3s;
+}
+
+.menu-btn span {
+  width: 24px;
+  height: 2px;
+  background-color: #fff;
+}
+
+.menu-btn:hover {
+  background: #252525;
+}
+
+.home-logo-mini img {
+  height: 40px; /* Логону чоңойтуу */
+  width: auto;
+}
+
+/* 🟢 Негизги плиткалар (Grid) */
+.home-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1.2fr; /* Сүрөттөгүдөй пропорция */
+  grid-template-rows: 280px 280px; /* Плиткалардын бийиктигин чоңойтуу */
+  gap: 30px; /* Плиткалардын ортосундагы боштук */
+  width: 100%;
+  max-width: 1200px;
+}
+
+.grid-item {
+  background: #151515; /* Плитканын фону */
+  border-radius: 24px; /* Бурчтарын тегеректөө */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(255, 255, 255, 0.03); /* Бир аз байкалар-байкалбас чек */
+}
+
+.grid-item:hover {
+  background: #1c1c1c;
+  transform: translateY(-10px); /* Өйдө көтөрүлүү эффекти */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* "Расписание" блогу эки катарды ээлейт */
+.grid-item.tall {
+  grid-row: span 2;
+  background: linear-gradient(145deg, #151515, #111111);
+}
+
+.icon-box {
+  width: 100px; /* Иконка контейнерин чоңойтуу */
+  height: 100px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Иконка сапатын бузбайт */
+}
+
+.grid-label {
+  font-size: 20px; /* Жазууну чоңойтуу */
+  font-weight: 400;
+  color: #ffffff;
+}
+
+/* Мобилдик телефондор үчүн ылайыкташтыруу */
+@media (max-width: 900px) {
+  .home-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+  }
+  .grid-item.tall {
+    grid-row: span 1;
+    height: 280px;
+  }
+}

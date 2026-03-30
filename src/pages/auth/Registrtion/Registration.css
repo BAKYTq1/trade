@@ -1,0 +1,296 @@
+/* --- Сиз берген негизги стилдер (өзгөртүүсүз) --- */
+.reg-container {
+  height: 100vh;
+  width: 100%;
+  background-color: #000;
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', Arial, sans-serif;
+  color: white;
+}
+
+.reg-overlay {
+  background: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reg-content {
+  display: flex;
+  width: 85%;
+  max-width: 1100px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  letter-spacing: -2px;
+}
+.t-red { color: #e51e25; }
+.t-white { color: #fff; }
+
+.reg-left {
+  flex: 1;
+  max-width: 380px;
+}
+.reg-left h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.reg-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.reg-input {
+  background: #111;
+  border: 1px solid #222;
+  padding: 18px;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.reg-input:focus {
+  border-color: #e51e25;
+}
+
+.reg-button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.reg-button:hover {
+  background: #e51e25;
+}
+
+.reg-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.info-block {
+  border-left: 4px solid #fff;
+  padding: 10px 0 10px 40px;
+  max-width: 450px;
+}
+
+.info-block h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
+
+.info-block p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #ccc;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+
+.paypal-icon {
+  width: 50px;
+  height: auto;
+}
+
+.paypal-icon img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.sub-text {
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 25px;
+  display: block;
+}
+.resend-btn {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 10px 0;
+  text-align: left;
+  padding: 0;
+}
+.back-btn {
+  background: none;
+  border: none;
+  color: #e51e25;
+  margin-top: 20px;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+/* --- 🟢 ТӨМӨНДӨГҮЛӨР КОШУМЧА СТИЛДЕР (Сүрөттөгү жаңы форма үчүн) --- */
+
+.reg-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.reg-label {
+  color: #666; /* Сүрөттөгүдөй бозомук жазуулар */
+  font-size: 13px;
+  margin-left: 2px;
+}
+
+.reg-input-group {
+  display: flex;
+  gap: 15px;
+}
+
+.gender-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 58px; /* Инпуттар менен бир деңгээлде болушу үчүн */
+}
+
+.gender-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+}
+
+.gender-option input[type="radio"] {
+  accent-color: #e51e25; /* Тандалган баскычтын түсү кызыл */
+  width: 18px;
+  height: 18px;
+}
+
+/* PayPal блоктун ичиндеги тегерекче логотип үчүн (скриншоттогудай) */
+.paypal-circle {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.paypal-circle img {
+  width: 24px;
+  filter: brightness(1.5);
+}
+/* Шаг 2 из 2 деген жазуунун стили */
+.step-indicator {
+  color: #555;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Сүрөттөгүдөй кара инпуттар */
+.reg-input-dark {
+  background: #1a1a1a; /* Кочкул кара түс */
+  border: none;
+  padding: 18px;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.reg-input-dark::placeholder {
+  color: #444; /* Placeholder бозомук */
+}
+
+/* Инпуттарды бир сапка тизүү */
+.reg-input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 5px;
+}
+
+/* Сүрөттөгүдөй боз баскыч */
+.reg-button-gray {
+  background: #2a2a2a;
+  color: #fff;
+  border: none;
+  padding: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.reg-button-gray:hover {
+  background: #333;
+}
+
+/* Пропустить жазуусу */
+.skip-link {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  margin-top: 25px;
+  width: 100%;
+  cursor: pointer;
+  text-align: center;
+}
+
+/* PayPal логотиби үчүн тегерекче (скриншоттогудай) */
+.paypal-circle {
+  width: 55px;
+  height: 55px;
+  background: rgba(255, 255, 255, 0.15); /* Тунук боз тегерек */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.paypal-circle img {
+  width: 25px;
+  filter: brightness(1.2);
+}
+/* Мышка барганда тексттин өңү тунук (invisible) болуп калат */
+.dynamic-input:hover {
+    color: transparent;
+    transition: color 0.2s ease;
+}
+
+/* Бирок ичин басканда (focus) кайра кара болуп, жазууга мүмкүн болсун */
+.dynamic-input:focus {
+    color: white; /* же сиз колдонгон тексттин өңү */
+}
